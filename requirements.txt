@@ -1,0 +1,14 @@
+# Versions with which all five notebooks were run and checked.
+# In Google Colab you do not need this file: the first cell of each notebook installs what it needs.
+numpy
+scipy
+matplotlib
+pyscf==2.15.1
+geometric==1.1.1
+rdkit==2026.9.2
+ase==3.29.0
+tblite
+openmm==8.6.1
+mdtraj==1.11.2
+py3Dmol
+jupyter

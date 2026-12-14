@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these notebooks, please cite them as below."
+title: "Computational chemistry with Python: notebook experiments for undergraduate courses"
+authors:
+  - family-names: Saurav
+    given-names: Sameer
+    orcid: "https://orcid.org/0009-0002-0281-1977"
+    affiliation: "A.N.S. College, Nabinagar (Magadh University, Bodh Gaya), India"
+  - family-names: Bajpai
+    given-names: Shitanshu
+    affiliation: "University of New Hampshire, USA"
+license: MIT
+repository-code: "https://github.com/sameersaurav/compchem-python-notebooks"
+keywords: [chemistry education, computational chemistry, Python, Jupyter, Google Colab]
